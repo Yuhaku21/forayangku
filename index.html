@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sepucuk Surat Untukmu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="hati" aria-hidden="true"></div>
+
+  <!-- Halaman 1: amplop -->
+  <main id="sampul">
+    <p class="kepada">Untuk <span id="namaDia"></span></p>
+    <button id="amplop" type="button" aria-label="Buka surat">
+      <span class="kertas-intip"></span>
+      <span class="badan"></span>
+      <span class="tutup"></span>
+      <span class="segel">&#10084;</span>
+    </button>
+    <p class="petunjuk">Sentuh segelnya untuk membuka</p>
+  </main>
+
+  <!-- Halaman 2: isi surat -->
+  <article id="surat" hidden>
+    <div class="kertas">
+      <p class="tanggal" id="tanggal"></p>
+      <h1 id="salam" tabindex="-1"></h1>
+      <div id="isi"></div>
+
+      <h2>Kenangan kita berdua</h2>
+      <div id="galeri"></div>
+
+      <p class="penutup" id="penutup"></p>
+      <p class="ttd" id="pengirim"></p>
+    </div>
+  </article>
+
+  <button id="tombolMusik" type="button" hidden>&#9835; Jeda lagu</button>
+  <audio id="lagu" src="musik/lagu.mp3" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
